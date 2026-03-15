@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Love Story - Khaleel ❤️ Sravani</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="background-canvas-container">
+        <canvas id="particles"></canvas>
+    </div>
+
+    <!-- Background Music -->
+    <audio id="bg-music" loop>
+        <source src="Evarevaro - NaaSongs.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="main-container">
+        <!-- Hero Section -->
+        <section id="hero" class="active">
+            <div class="content glass">
+                <p class="fade-in-text">Some stories don’t start in movies…</p>
+                <p class="fade-in-text delay-1">They start in a Real Estate Office ❤️</p>
+                <div class="name-reveal delay-2">
+                    <h1>Khaleel ❤️ Sravani</h1>
+                </div>
+                <button id="start-btn" class="glow-btn delay-3">✨ Tap to Begin Our Story</button>
+            </div>
+        </section>
+
+        <!-- Story Section -->
+        <section id="story" class="hidden">
+            <div class="story-content-wrapper">
+                <div id="story-line-container" class="glass story-card">
+                    <!-- Lines will be injected by JS -->
+                </div>
+                <p class="tap-hint">Tap anywhere to continue... ✨</p>
+            </div>
+        </section>
+
+        <!-- Puzzle Section -->
+        <section id="puzzle" class="hidden">
+            <div class="glass">
+                <h2 class="elegant-text">Moments of Us</h2>
+                <div class="puzzle-cards-container">
+                    <div class="puzzle-card" data-message="Memories">
+                        <div class="card-content">💖<br>I want to hold your things when we go out...</div>
+                        <canvas class="scratch-canvas"></canvas>
+                    </div>
+                    <div class="puzzle-card" data-message="The Promise">
+                        <div class="card-content">💖<br>I want to hold your hand till my last breath... Will you accept? ❤️</div>
+                        <canvas class="scratch-canvas"></canvas>
+                    </div>
+                    <div class="puzzle-card" data-message="The Journey">
+                        <div class="card-content">💖<br>Will you be my dance partner as well as life partner? ❤️</div>
+                        <canvas class="scratch-canvas"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proposal Section -->
+        <section id="proposal" class="hidden">
+            <div class="spotlight"></div>
+            <div class="arrow-container">
+                <div class="arrow">💘</div>
+            </div>
+            <div id="final-puzzle" class="glass">
+                <div class="proposal-text">
+                    <h2 class="elegant-text">Sravani…</h2>
+                    <p class="proposal-question">Will you marry me<br>And stay with me<br>For the rest of our life? ❤️</p>
+                </div>
+                <div id="ring-container" class="hidden">
+                    <div class="ring">💍</div>
+                </div>
+                <div class="proposal-actions">
+                    <button id="yes-btn" class="glow-btn">✅ Yes Khaleel ❤️</button>
+                    <button id="hug-btn" class="glow-btn secondary">😊 I need one hug first</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Celebration Overlay -->
+    <div id="celebration-overlay" class="hidden"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
